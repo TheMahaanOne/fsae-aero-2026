@@ -10,6 +10,12 @@
 
 # Formula Student Aerodynamic Package — TUFF-XVIII (2026)
 
+> **Please read before using anything here.** This work is published to be seen, not reused.
+> Making a repository public on GitHub grants the right to view and fork it, and nothing more
+> ([GitHub ToS, D.5](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)).
+> No licence is granted to use the geometry, airfoil data, figures or results. See [LICENSE](LICENSE).
+> Ask me and I will usually say yes: malhanakshay@gmail.com
+
 **Team Fateh Racing, Thapar Institute of Engineering & Technology**
 Aerodynamics Lead (Jul 2025 – present) · Aerodynamicist (Oct 2023 – Jul 2025)
 Formula Bharat & Supra SAE 2026 · **Supra SAE 2026: P3 overall, P2 Engineering Design Report**

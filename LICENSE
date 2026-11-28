@@ -1,0 +1,56 @@
+Copyright (c) 2026 Akshay Malhan and Team Fateh Racing,
+Thapar Institute of Engineering & Technology.
+
+All rights reserved.
+
+This repository documents the TUFF-XVIII aerodynamic package. It is published
+so that the work can be seen and assessed. It is not published for reuse.
+
+
+WHAT MAKING THIS REPOSITORY PUBLIC DOES AND DOES NOT GRANT
+
+Publishing a repository publicly on GitHub grants other users one thing: the
+right to view it and to fork it on GitHub. GitHub's Terms of Service, section
+D.5, limits that grant to use "through the Service as permitted by GitHub's
+functionality," and states that an owner "may grant additional rights by
+adopting a license."
+
+No additional rights are granted here.
+
+Public does not mean unlicensed, and it does not mean free to use. Where a
+repository carries no permissive licence, default copyright applies and no
+permission to copy, modify or build upon the work exists.
+
+
+WHAT YOU MAY NOT DO WITHOUT WRITTEN PERMISSION
+
+  - Use any geometry, airfoil coordinates, CAD model, mesh or simulation
+    setup originating from this project, including any version obtained
+    before this notice was added.
+  - Run simulations on this geometry, or publish, post or submit results
+    derived from it.
+  - Use this work, in whole or in part, as the basis for a vehicle component.
+  - Reproduce the figures, renders, CFD images or written content here
+    outside of ordinary quotation with attribution.
+
+This applies to the geometry and airfoil data that were previously present in
+this repository and have since been made private. Removal from the public
+repository does not grant a licence to anyone holding an earlier copy.
+
+
+WHAT YOU MAY DO
+
+  - Read it, learn from it, and link to it.
+  - Quote or cite it with attribution.
+  - Ask. Permission is often given, and costs nothing to request.
+
+Contact: malhanakshay@gmail.com
+
+
+A NOTE FOR FORMULA STUDENT TEAMS
+
+Competition rules require that your vehicle be conceived, designed and
+fabricated by your own team members. Running geometry taken from another
+team's repository puts your Design Event submission at risk regardless of
+anything written here. Please design your own. I am glad to discuss method,
+setup and what we learned; that is the part worth having anyway.
