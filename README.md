@@ -146,7 +146,7 @@ An **inwashing multi-element assembly with integrated air-dams** sits ahead of t
 | Post-processing | Pressure and velocity fields, Q-criterion vortex structures, lift and drag along the car length |
 
 <p align="center"><img src="images/cfd/domain_cross_section_with_refinement_regions.jpg" width="49%"> <img src="images/cfd/surface_mesh_and_refinement_full_car_front_view.jpg" width="37%"></p>
-<p align="center"><img src="images/cfd/q_criterion.jpg" width="49%"> <img src="images/cfd/velocity_side_with_aero.jpg" width="49%"></p>
+<p align="center"><img src="images/cfd/velocity_side_with_aero.jpg" width="49%"></p>
 <p align="center"><img src="images/cfd/velocity_side_no_aero.jpg" width="60%"><br><sub>Baseline car without aero, for comparison</sub></p>
 
 ## 6. Attitude sweeps & aeromaps
